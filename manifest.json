@@ -1,0 +1,1 @@
+{"name":"Putao · 通用复习台","short_name":"Putao","description":"导入课件，在本机生成复习计划、知识卡片和自测题。","start_url":"./","display":"standalone","background_color":"#f8f9ff","theme_color":"#f6f6ff","lang":"zh-CN","icons":[{"src":"./putao.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}

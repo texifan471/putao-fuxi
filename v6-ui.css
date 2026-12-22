@@ -1,0 +1,43 @@
+/* All deep-study styles are scoped; the existing local practice workflow is preserved. */
+.v6-gateway,.v6-room,.v6-studiohost{--v6-ink:#282843;--v6-muted:#625e79;--v6-line:#e0dff2;color:#282843;overflow-wrap:anywhere;min-width:0}
+.v6-gateway{border:1px solid #dfd9fa;border-left:5px solid #7760ed;border-radius:16px;margin:1.5rem 0;padding:1.3rem;background:#f5f5ff}
+.v6-kicker{color:#5c46c4;letter-spacing:.1em;font-size:.8rem;font-weight:760;margin:0 0 .45rem}
+.v6-gateway h3,.v6-pane h3,.v6-studiohost h3{font-size:clamp(1.25rem,2.6vw,1.65rem);line-height:1.4;margin:.1rem 0 .35rem}
+.v6-note,.v6-small{color:#615e78}.v6-note{margin:.35rem 0 .83rem}.v6-small{font-size:.88rem}.v6-setup{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--v6-line)}
+.v6-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));gap:.65rem .9rem;margin:.75rem 0}
+.v6-picks{max-height:18rem;overflow:auto;padding:.2rem}.v6-sourcepick,.v6-option{display:flex;align-items:flex-start;gap:.65rem;padding:.6rem .4rem;line-height:1.55;min-height:44px;font-size:.94rem}
+.v6-sourcepick input[type=checkbox],.v6-option input[type=radio]{display:inline-block;flex:0 0 18px;min-height:18px;height:18px;width:18px;margin:.18rem 0 0;padding:0;accent-color:#614ad2}
+.v6-actions,.v6-tabs,.v6-qhead{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}.v6-actions{margin:.6rem 0}
+.v6-details{background:#f9f9ff;border:1px solid #e0dff2;border-radius:.65rem;padding:.2rem .75rem;margin:.8rem 0;color:#1a332b}
+.v6-details>summary{font-weight:680;cursor:pointer;padding:.58rem 0;min-height:44px}.v6-details[open]>summary{border-bottom:1px solid #dbe6dc;margin-bottom:.5rem}.v6-file{display:inline-block;margin:.25rem .4rem .25rem 0}.v6-file label{cursor:pointer;margin:0}.v6-file:focus-within label{outline:3px solid #94580b;outline-offset:3px}
+.v6-stage{margin-top:1rem}.v6-phase{border-top:1px solid var(--v6-line);padding-top:.6rem;margin-top:1.1rem}.v6-phase h4,.v6-setup h4{font-size:1.08rem;margin:.5rem 0}.v6-phase .primary{margin-right:.5rem}
+.v6-alert,.v6-feedback[data-error="1"]{color:#6d310e;background:#fff2df;border:1px solid #dfbd93}
+.v6-feedback,.v6-resultmsg{border-radius:.55rem;color:#204f40;background:#f1edff;padding:.65rem .85rem;white-space:pre-line;overflow-wrap:anywhere}
+.v6-feedback:empty{display:none}
+.v6-reading main>.intro,.v6-reading main>.layout{display:none}.v6-room,.v6-studiohost{max-width:54rem;margin:1rem auto;background:#ffffff;border:1px solid #e5e2f5;border-radius:1.2rem;padding:clamp(1rem,3.4vw,2.3rem)}
+.v6-roomhead{position:relative;padding-bottom:.55rem}.v6-roomhead h2{font-size:clamp(1.65rem,4vw,2.65rem);line-height:1.26;margin:.4rem 0}.v6-roomhead .secondary{margin:.15rem 0 .4rem}
+.v6-tabs{gap:.28rem;border-bottom:1px solid var(--v6-line);padding-bottom:.6rem;align-items:stretch}
+.v6-tab,.v6-chip{min-height:44px;border:1px solid #b5c7bd;color:#1c4739;background:#f5f9f5;font-weight:650;border-radius:.65rem;padding:.42rem .78rem;}
+.v6-tab[aria-pressed=true]{background:#674bea;color:#fff;border-color:#674bea}
+.v6-pane{padding-top:1.25rem}.v6-sheet,.v6-day,.v6-edge{border:1px solid var(--v6-line);border-radius:.85rem;padding:1rem 1.05rem;margin:.8rem 0;background:#fff}
+.v6-sheet h4{font-size:1.12rem;line-height:1.55;margin:.3rem 0 .65rem}.v6-sheet p,.v6-day p{margin:.4rem 0;white-space:pre-line}
+.v6-aside{padding:.62rem .85rem;background:#f7f6ff;border-left:3px solid #af9bf6;margin:.7rem 0;border-radius:.15rem .45rem .45rem .15rem}
+.v6-cite{padding:.4rem .25rem}.v6-cite blockquote{white-space:pre-wrap;margin:.3rem 0 .6rem;padding-left:.7rem;border-left:2px solid #839f8f;color:#384c42}
+.v6-edge{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}.v6-edge>*{max-width:100%}.v6-chip{text-align:left;overflow-wrap:anywhere}.v6-qhead{justify-content:space-between}
+.v6-response{border:0;padding:0;margin:.8rem 0;min-inline-size:0}.v6-response>legend{font-size:.9rem;font-weight:600;color:var(--v6-muted);padding:0}.v6-option{border:1px solid var(--v6-line);border-radius:.6rem;font-weight:500;padding:.65rem;margin:.35rem 0}.v6-solution{margin:1rem 0}.v6-solution h5{font-size:1rem;margin:.8rem 0 .3rem}.v6-solution ul,.v6-solution ol{padding-left:1.5rem;margin:.3rem 0}.v6-solution li{margin:.22rem 0;white-space:pre-line}
+.v6-clock{font-weight:750;font-size:1.3rem;font-variant-numeric:tabular-nums}.v6-planrow input[type=checkbox]{width:auto}
+#v6-print{display:none}
+@media(max-width:520px){.v6-room,.v6-studiohost{padding:1rem .75rem}.v6-gateway{padding:1rem .8rem}.v6-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.v6-tab{padding:.4rem .2rem;font-size:.9rem}.v6-sheet{padding:.75rem}.v6-actions>.secondary,.v6-actions>.primary{flex:1 1 8rem}.v6-sourcepick,.v6-option{font-size:1rem}.v6-room input,.v6-room textarea,.v6-setup input,.v6-setup textarea{font-size:16px}}
+@media print{.v6-room,.v6-studiohost,#v6-print{display:none!important}.v6-printing #v6-print{display:block!important}.v6-printing #main,.v6-printing #share-panel,.v6-printing .skip,.v6-printing footer,.v6-printing .sitehead{display:none!important}#v6-print{font-family:serif;color:black;white-space:normal}#v6-print article{border-bottom:1px solid #bbb;padding:.4rem 0}#v6-print h3,#v6-print h4,#v6-print h5{break-after:avoid}#v6-print .v6-lines{min-height:5em}.v6-printing .v6-details{background:none}.v6-printing .v6-details summary{list-style:none}}
+
+@page { size: A4; margin: 15mm 16mm; }
+
+@media print { #v6-print article:has(.v6-lines) { break-inside: avoid; } }
+/* Compact print spacing keeps a citation with its label, not alone on a final page. */
+@media print{#v6-print .v6-sheet{margin:.35rem 0;padding:.2rem 0}#v6-print .v6-sheet p{margin:.22rem 0}#v6-print .v6-sheet .v6-aside{padding:.25rem .6rem;margin:.3rem 0}#v6-print .v6-sheet .v6-cite{padding:.1rem 0;break-inside:avoid}#v6-print .v6-sheet blockquote{margin:.1rem 0 .2rem}}
+.v6-copytask{margin-block:.5rem}.v6-copybox textarea{display:block;width:100%;font-size:1rem}
+
+@media print{
+ #v6-print.v6-sprint-print .v6-sprint-paper-card{break-inside:avoid;margin:.2rem 0;padding:.25rem 0}
+ #v6-print.v6-sprint-print .v6-sprint-paper-card p{margin:.18rem 0}
+}
