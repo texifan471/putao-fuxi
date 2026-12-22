@@ -8,7 +8,7 @@ const set=(id,s)=>{$(id).textContent=s;$(id).hidden=!s;};
 const value=id=>$(id).value.trim();
 const num=(id,lo,hi)=>{const n=Number(value(id));return Number.isInteger(n)&&n>=lo&&n<=hi?n:null;};
 
-const publicURL='https://putao.liunianputao.com/';
+const publicURL=new URL('./',location.href).href;
 let files=[],busy=false,seq=0,step=2,view='plan',job=null,data=null,sections=[],cursor=0,retryCursor=0,timer=null,epoch=0,restoreSeq=0;
 let attempts=new Map(),retryAttempts=new Map(),wrong=new Set();
 let exam={active:false,end:0,done:false,answers:new Map(),checked:false},dirty=false;
