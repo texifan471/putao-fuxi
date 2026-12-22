@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="108" viewBox="0 0 226 108">
+<defs>
+<linearGradient id="red" x2=".15" y2="1"><stop stop-color="#ff9894"/><stop offset="1" stop-color="#ff5558"/></linearGradient><linearGradient id="blue" x2=".15" y2="1"><stop stop-color="#91c9ff"/><stop offset="1" stop-color="#3975f2"/></linearGradient><linearGradient id="org" x2=".15" y2="1"><stop stop-color="#ffc785"/><stop offset="1" stop-color="#ff8b46"/></linearGradient>
+<linearGradient id="paper" x2=".3" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#fafaff"/></linearGradient>
+<filter id="sd" x="-60%" y="-40%" width="230%" height="200%"><feDropShadow dy="5" dx="0" stdDeviation="4" flood-color="#5c58c2" flood-opacity=".16"/></filter>
+<path id="base" stroke-width="1" d="M0 9q0-9 9-9h31l20 20v48q0 9-9 9H9q-9 0-9-9Z" fill="url(#paper)"/>
+<path id="f" d="M40 0v12q0 8 8 8h12Z"/>
+<g id="line" stroke-width="3.3" stroke-linecap="round"><path d="M12 20h15m-15 8h34M12 36h34"/></g>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="m21 58-9-2m14-7-8-6m180-2 7-9m-3 18 11-3" fill="none" stroke="#b9b0ff" stroke-width="3.5"/>
+<path d="M53 5q1 9 10 10-9 1-10 10-1-9-10-10Q52 14 53 5M187 76q1 7 8 8-7 1-8 8-1-7-8-8Q186 83 187 76" fill="#fcce4e"/><circle cx="156" cy="10" r="3" fill="#c3aaff"/><circle cx="30" cy="77" r="3" fill="#9cbaff"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" font-weight="bold">
+<g transform="translate(45 20) rotate(-15 30 38) scale(.93)" filter="url(#sd)"><use href="#base" stroke="#b4ccf8"/><use href="#f" fill="#afcffd"/><use href="#line" stroke="#bbd7fc"/><rect x="-5" y="40" width="50" height="29" rx="6" fill="url(#blue)"/><text x="20" y="60.5" font-size="18" fill="#fff">W</text></g>
+<g transform="translate(129 19) rotate(15 30 38) scale(.93)" filter="url(#sd)"><use href="#base" stroke="#ffcfb8"/><use href="#f" fill="#ffd3ab"/><use href="#line" stroke="#ffd5bc"/><rect x="17" y="40" width="50" height="29" rx="6" fill="url(#org)"/><text x="42" y="60" font-size="15.7" fill="#fff">PPT</text></g>
+<g transform="translate(80 8) scale(1.09)" filter="url(#sd)"><use href="#base" stroke="#ffc6ca"/><use href="#f" fill="#ffb8b6"/><use href="#line" stroke="#ffd1d1"/><rect x="5" y="41" width="50" height="27" rx="6" fill="url(#red)"/><text x="30" y="60" font-size="15.5" letter-spacing=".4" fill="#fff">PDF</text></g>
+</g></g></svg>
