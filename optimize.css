@@ -1,0 +1,5 @@
+.po-fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;min-height:44px;padding:10px 16px;border:0;border-radius:999px;background:#6c3fa0;color:#fff;font-size:15px;box-shadow:0 4px 16px rgba(35,32,43,.25)}
+.po-panel{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:61;width:min(92vw,420px);background:#fff;color:#23202b;border-radius:16px;padding:20px;box-shadow:0 12px 40px rgba(35,32,43,.3);font-size:16px;line-height:1.6}
+.po-panel h3{margin:0 0 8px}.po-panel button{min-height:44px;padding:8px 20px;border-radius:10px}
+.po-note{color:#5b5566;font-size:14px}
+@media (max-width:640px){button,input,select,textarea{min-height:44px}body{-webkit-text-size-adjust:100%}}
